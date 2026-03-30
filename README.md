@@ -1,5 +1,9 @@
 # VEROQ Chat
 
+[![License](https://img.shields.io/badge/license-MIT-2EE89A)](LICENSE)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-2EE89A)](https://typescriptlang.org)
+[![VEROQ](https://img.shields.io/badge/powered%20by-VEROQ-2EE89A)](https://veroq.ai)
+
 Interactive chat interface for financial intelligence. Ask questions, get streaming answers with evidence and trade signals.
 
 ## Quick Start
