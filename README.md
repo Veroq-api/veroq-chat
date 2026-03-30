@@ -14,13 +14,37 @@ export VEROQ_API_KEY=vq_live_xxx
 python chat.py
 ```
 
+## Example Output
+
+```
+VEROQ Chat — ask anything about markets
+Type 'quit' to exit
+
+You: How is NVDA doing?
+
+VEROQ: NVDA is trading at $167.46, down 2.21%. RSI at 35.84 signals
+oversold conditions. The 20-day SMA sits at $179.43, placing the stock
+6.7% below trend. Sentiment has shifted bullish with a 1-day streak.
+  Signal: HOLD (50/100)
+  Try: NVDA competitors | NVDA earnings | Bull vs bear NVDA
+
+You: verify NVIDIA beat Q4 earnings
+
+VEROQ: SUPPORTED (85% confidence)
+  Multiple sources confirm NVIDIA reported record Q4 revenue...
+  Evidence: 5 sources
+    [supports] Reuters
+    [supports] Bloomberg
+    [supports] CNBC
+```
+
 ## Features
 
-- Interactive REPL -- ask anything about markets
-- Real-time SSE streaming -- answers appear token by token
+- Interactive REPL with streaming responses
+- Automatic `/verify` detection for fact-checking
 - Trade signals on every ticker query
-- Evidence chains on verification queries
-- Follow-up suggestions after every answer
+- Follow-up suggestions
+- Evidence chains on verification
 
 ## Links
 
